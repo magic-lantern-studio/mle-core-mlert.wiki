@@ -13,3 +13,18 @@ The GTK+ **libmlert** library implementation has the following dependencies:
 ## Magic Lantern SDK
 
 Build and installation instructions for the Magic Lantern SDK components can be found on the [SDK Build Environment for Linux Platform](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-for-Linux-Platform) wiki.
+
+# Run CMake
+
+The GTK+ libmlert library build environment uses **cmake**. It will check for the Gtk+ dependencies.
+
+To generate a build environment with UNIX Makefiles do the following:
+
+~~~~~
+cd $MLE_HOME/Core/mlert/linux
+cmake -Hruntime -Bruntime_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
+~~~~~
+
+Note
+
+To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug.
