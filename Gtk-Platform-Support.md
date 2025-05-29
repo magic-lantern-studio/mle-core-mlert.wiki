@@ -25,6 +25,24 @@ cd $MLE_HOME/Core/mlert/linux
 cmake -Hruntime -Bruntime_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
 ~~~~~
 
-Note
+>[!Note]
+> To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug.
 
-To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug.
+# Build libmlert
+
+Build the libmlert library, **libmlert.so**:
+
+~~~~~
+cd ivstage_runtime_build
+make
+~~~~~
+
+# Install libmlert
+
+To install the library, header files and documentation, do the following:
+
+~~~~~
+make install
+~~~~~
+
+The library will be installed in _$MLE_ROOT/lib/mle/runtime_. The header files will be installed in the _$MLE_ROOT/include/mle_ directory. HTML pages are populated in the $MLE_ROOT/doc/core/html directory. The manual pages are installed into $MLE_ROOT/doc/core/man.
