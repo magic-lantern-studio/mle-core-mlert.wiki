@@ -30,10 +30,10 @@ cmake -Hruntime -Bruntime_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -
 
 # Build libmlert
 
-Build the libmlert library, **libmlert.so**:
+Build the Magic Lantern Runtime library, **libmlert.so**:
 
 ~~~~~
-cd ivstage_runtime_build
+cd runtime_build
 make
 ~~~~~
 
