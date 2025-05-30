@@ -28,6 +28,14 @@ cmake -Hruntime -Bruntime_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -
 >[!Note]
 > To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug.
 
+## Eclipse IDE Support
+
+Project files for the Eclipse IDE can be generated using cmake. Replace the above -G option with **-G "Eclipse CDT4 - Unix Makefiles"**. For example
+
+~~~~~
+cmake -Hruntime -Bruntime_build -G "Eclipse CDT4 - Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
+~~~~~
+
 # Build libmlert
 
 Build the Magic Lantern Runtime library, **libmlert.so**:
