@@ -36,7 +36,7 @@ Project files for the Eclipse IDE can be generated using cmake. Replace the abov
 cmake -Hruntime -Bruntime_build -G "Eclipse CDT4 - Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
 ~~~~~
 
-This will generate .project and .cproject files for the Eclipse IDE. To use, import the Eclipse project now located in the runtime_build directory. If successful you should see the following project in the "Project Explorer":
+This will generate _.project_ and _.cproject_ files for the Eclipse IDE. To use, import the Eclipse project now located in the _runtime_build_ directory. If successful you should see the following project in the _"Project Explorer"_:
 
 ![mlert-Release Eclipse IDE CMake Project](https://github.com/magic-lantern-studio/mle-core-mlert/blob/master/mlert/linux/gtk/doc/Eclipse-IDE_CMake_Release_Project-Explorer_20250530.png)
 
