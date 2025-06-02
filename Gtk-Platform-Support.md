@@ -33,7 +33,7 @@ cmake -Hruntime -Bruntime_release -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release
 Project files for the Eclipse IDE can be generated using cmake. Replace the above -G option with **-G "Eclipse CDT4 - Unix Makefiles"**. For example
 
 ~~~~~
-cmake -Hruntime -Bruntime_runtime -G "Eclipse CDT4 - Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
+cmake -Hruntime -Bruntime_release -G "Eclipse CDT4 - Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
 ~~~~~
 
 This will generate _.project_ and _.cproject_ files for the Eclipse IDE. To use, import the Eclipse project now located in the _runtime_build_ directory. If successful you should see the following project in the _"Project Explorer"_:
