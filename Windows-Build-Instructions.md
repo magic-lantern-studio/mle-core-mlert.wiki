@@ -10,7 +10,7 @@ These instructions build the Core runtime libraries for the Magic Lantern Studio
 
 The following dependencies are required to build these libraries:
 
-[Environment Variables](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-using-Microsoft-Visual-Studio#environment-variables)
+  * [Environment Variables](https://github.com/magic-lantern-studio/mle-documentation/wiki/SDK-Build-Environment-using-Microsoft-Visual-Studio#environment-variables)
 
 # Visual Studio Build Instructions
 
