@@ -16,7 +16,7 @@ The following dependencies are required to build these libraries:
 
 These instructions build the Magic Lantern SDK Runtime Engine libraries for the Windows platform. 
 
-  * Visual Studio 2022 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc15\MleRT.sln"_
+  * Visual Studio 2022 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc17\MleRT.sln"_
   * Visual Studio 2017 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc15\MleRT.sln"_ (**Obsolete**)
   * Visual Studio 2010 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc10\MleRT.sln"_ (**Obsolete**)
   * Visual Studio 2005 Solution: _"$MLE_HOME\Core\mlert\win32\build\msvc8\MleRT.sln"_ (**Obsolete**)
