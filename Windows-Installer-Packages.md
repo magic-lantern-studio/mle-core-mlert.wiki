@@ -15,3 +15,13 @@ The Release **mlert_wix_package.msi** file will be found in the %MLE_HOME%\Core\
 ### Install mlert Release Package
 
 TBD
+
+## Build mlert Debug Package
+
+Select the **Debug** configuration in Visual Studio 2022 MleRT Solution. Build the package by right-clicking on the _mlert_wix_package_ Visual Studio 2022 project and selecting **Build**. The mlert Debug library will be built and the artifacts will be placed into the MSI package.
+
+The Debug **mlert_wix_package.msi** file will be found in the %MLE_HOME%\Core\mlert\win32\build\msvc17\mlert_wix_package\bin\x64\Debug\en-US directory.
+
+### Install mlert Debug Package
+
+TBD
