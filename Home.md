@@ -2,6 +2,18 @@ Welcome to the mle-core-mlert wiki!
 
 This wiki provides user and developer documentation for the Magic Lantern Runtime Engine libraries.
 
+# Build Status
+
+Actions CI for Ubuntu 24.04 LTS 64bit: 
+<a href="https://github.com/magic-lantern-studio/mle-core-mlert/actions/workflows/continuous-integration-ubuntu-24.04.yml">
+  <img src="https://github.com/magic-lantern-studio/mle-core-mlert/actions/workflows/continuous-integration-ubuntu-24.04.yml/badge.svg" alt="Ubuntu 24.04 build">
+</a>
+
+Actions CI for Visual Studio 2022: 
+<a href="https://github.com/magic-lantern-studio/mle-core-mlert/actions/workflows/continuous-integration-windows-msvc17.yml">
+  <img src="https://github.com/magic-lantern-studio/mle-core-mlert/actions/workflows/continuous-integration-windows-msvc17.yml/badge.svg" alt="Windows build">
+</a>
+
 # Documentation
 
 To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation).
