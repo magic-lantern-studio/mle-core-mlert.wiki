@@ -21,6 +21,8 @@ Actions Unit Tests for Ubuntu 24.04 LTS 64bit:
   <img src="https://github.com/magic-lantern-studio/mle-core-mlert/actions/workflows/unit-tests-ubuntu-24.04.yml/badge.svg" alt="Ubuntu 24.04 unit tests">
 </a>
 
+See [Unit Tests](Unit-Tests) for what the tests check and how to run them.
+
 # Documentation
 
 To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation).
