@@ -29,6 +29,10 @@ To become familiar with Magic Lantern, begin browsing at [Magic Lantern Document
 
 Additional Magic Lantern Studio Organization documentation can be found on the [github project web site](https://magic-lantern-studio.github.io).
 
+## API Reference
+
+The [API reference](https://magic-lantern-studio.github.io/mle-core-mlert/) describes the public headers of libmlert, with one reference for each of the runtime, rehearsal and inventor libraries. It is also available as Unix manual pages.
+
 ## Legacy Documentation [Deprecated]
 
 Legacy documentation can still be found on the SourceForge wiki at:
