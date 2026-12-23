@@ -136,4 +136,4 @@ Three workflows run these tests:
 * [Sanitizers (Ubuntu 24.04)](https://github.com/magic-lantern-studio/mle-core-mlert/actions/workflows/sanitizers-ubuntu-24.04.yml) builds the libraries and the tests of each flavor with AddressSanitizer and UndefinedBehaviorSanitizer, and runs the whole suite and the fuzz replay under them. A memory error, a leak or undefined behavior fails the job.
 * [Fuzz (Ubuntu 24.04)](https://github.com/magic-lantern-studio/mle-core-mlert/actions/workflows/fuzz-ubuntu-24.04.yml) fuzzes the workprint loaders of the rehearsal and Inventor libraries with libFuzzer, each week or when started by hand. The playprint of the runtime library is not fuzzed. A crash fails the job and the input is uploaded.
 
-See also [Continuous Integration](Continuous-Integration). The tests are not run on Windows.
+See also [Continuous Integration](Continuous-Integration). On Windows, see [Windows Unit Tests](Windows-Unit-Tests).
